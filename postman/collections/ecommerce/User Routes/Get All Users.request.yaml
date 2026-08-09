@@ -1,0 +1,5 @@
+$kind: http-request
+name: Get All Users
+url: http://localhost:4000/api/v1/admin/users
+method: GET
+order: 579283372191060

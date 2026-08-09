@@ -1,0 +1,4 @@
+$kind: http-request
+url: '{{url}}/api/v1/product/{{productId}}'
+method: GET
+order: 4464328477969639

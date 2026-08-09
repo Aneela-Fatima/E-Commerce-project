@@ -1,0 +1,5 @@
+$kind: http-request
+name: Get Single user Detail
+url: http://localhost:4000/api/v1/admin/user/6a771308d4ad1262248230b7
+method: GET
+order: 4298695782151

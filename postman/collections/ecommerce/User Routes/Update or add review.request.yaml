@@ -1,0 +1,16 @@
+$kind: http-request
+name: Update or add review
+url: http://localhost:4000/api/v1/review
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"productId\": \"6a75d3b8d027c0ab40d4c34a\",\r
+
+    \    \"comment\": \"good\",\r
+
+    \    \"rating\": 4\r
+
+    }"
+order: 1786261187906

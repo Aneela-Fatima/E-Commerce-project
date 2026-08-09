@@ -1,0 +1,5 @@
+$kind: http-request
+url: ""
+method: GET
+examples: .resources/Get ALL PRODUCTS.resources/examples
+order: 3526627617575923

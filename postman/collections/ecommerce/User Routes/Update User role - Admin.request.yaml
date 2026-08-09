@@ -1,0 +1,16 @@
+$kind: http-request
+name: Update User role -- Admin
+url: http://localhost:4000/api/v1/admin/user/6a771308d4ad1262248230b7
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"sannafatima692@gmail.com\",\r
+
+    \    \"name\": \"Sanna Fatima\",\r
+
+    \    \"role\": \"admin\"\r
+
+    }"
+order: 5051248108217
